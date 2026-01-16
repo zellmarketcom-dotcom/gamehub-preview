@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GameHub – Gaming & Esports Blog Template</title>
+  <meta name="description" content="GameHub is a dark, modern HTML blog template for gaming news, esports, and game reviews. Static HTML – no CMS.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html" title="GameHub Home">
+        <span class="logo" aria-hidden="true"></span>
+        <span>GameHub</span>
+      </a>
+
+      <div class="nav-links" role="navigation" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme title="Toggle theme" aria-label="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 13.4A8.5 8.5 0 1110.6 3a6.7 6.7 0 0010.4 10.4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn hamburger" type="button" data-burger title="Menu" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-card">
+        <span class="badge">⚡ Trending • Clean & Fast</span>
+        <div class="kicker">Play. Review. Dominate.</div>
+        <h1>A dark blog template for gaming & esports creators.</h1>
+        <p class="lead">Minimal layout, responsive cards, and a built-in post page. Customize colors, fonts, and content in minutes.</p>
+
+        <div class="search" role="search" aria-label="Search posts">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.3-4.3m1.3-5.4a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" placeholder="Search posts… (demo filter)" data-search>
+        </div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px">
+          <a class="btn primary" href="#latest">Explore posts <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-5-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn" href="about.html">About GameHub</a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+        <div class="panel">
+          <h3>Quick setup</h3>
+          <p>Replace text + images, upload to any hosting. No CMS required.</p>
+          <div class="pills" id="categories" style="margin-top:12px">
+            <span class="pill">Lifestyle</span>
+            <span class="pill">Productivity</span>
+            <span class="pill">Travel</span>
+            <span class="pill">Tech</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>News box</h3>
+          <p>Use this block for your email signup (Mailchimp, ConvertKit, etc.).</p>
+          <div class="field">
+            <input type="email" placeholder="Email address (demo)">
+            <button class="btn primary" type="button">Subscribe</button>
+          </div>
+          <p class="small" style="margin-top:10px">Tip: Connect a real form with your provider.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="main" id="latest">
+  <div class="container">
+    <div class="grid">
+      <div class="cards" aria-label="Latest posts">
+
+        <article class="card" data-post-card data-title="The Journey to a Healthier Lifestyle">
+          <a class="thumb" href="post.html" aria-label="Open post">
+            <img src="images/placeholder.svg" alt="Post image">
+          </a>
+          <div class="content">
+            <div class="meta">
+              <span class="badge">Lifestyle</span><span class="dot"></span>
+              <span>5 min read</span><span class="dot"></span>
+              <span>Jan 2026</span>
+            </div>
+            <h2><a href="post.html">The Journey to a Healthier Lifestyle</a></h2>
+            <p>Simple habits, realistic goals, and a calm routine that actually sticks.</p>
+            <div class="actions">
+              <a class="btn primary" href="post.html">Read more <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-5-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="btn" href="post.html#comments">Comments</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-post-card data-title="Exploring the Beauty of Slow Mornings">
+          <a class="thumb" href="post.html" aria-label="Open post">
+            <img src="images/placeholder.svg" alt="Post image">
+          </a>
+          <div class="content">
+            <div class="meta">
+              <span class="badge">Productivity</span><span class="dot"></span>
+              <span>7 min read</span><span class="dot"></span>
+              <span>Jan 2026</span>
+            </div>
+            <h2><a href="post.html">Exploring the Beauty of Slow Mornings</a></h2>
+            <p>A gentle start, better focus, and why doing less can create more.</p>
+            <div class="actions">
+              <a class="btn primary" href="post.html">Read more <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-5-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="btn" href="post.html#comments">Comments</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-post-card data-title="Tips for a Productive Morning Routine">
+          <a class="thumb" href="post.html" aria-label="Open post">
+            <img src="images/placeholder.svg" alt="Post image">
+          </a>
+          <div class="content">
+            <div class="meta">
+              <span class="badge">Work</span><span class="dot"></span>
+              <span>6 min read</span><span class="dot"></span>
+              <span>Jan 2026</span>
+            </div>
+            <h2><a href="post.html">Tips for a Productive Morning Routine</a></h2>
+            <p>Wake up with purpose: a realistic checklist for busy people.</p>
+            <div class="actions">
+              <a class="btn primary" href="post.html">Read more <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-5-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="btn" href="post.html#comments">Comments</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="side-block">
+          <h3>About me</h3>
+          <p class="small">Hi, I'm Alex — I write about lifestyle, work, and building better routines. Replace this text with your bio.</p>
+          <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+            <a class="btn" href="about.html">Read bio</a>
+            <a class="btn primary" href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="side-block">
+          <h3>Popular posts</h3>
+          <div class="list">
+            <a href="post.html">
+              <span class="mini"><img src="images/placeholder.svg" alt=""></span>
+              <span>
+                <div class="t">Small habits that change everything</div>
+                <div class="d">Lifestyle • 4 min</div>
+              </span>
+            </a>
+            <a href="post.html">
+              <span class="mini"><img src="images/placeholder.svg" alt=""></span>
+              <span>
+                <div class="t">How to write when you feel stuck</div>
+                <div class="d">Writing • 6 min</div>
+              </span>
+            </a>
+            <a href="post.html">
+              <span class="mini"><img src="images/placeholder.svg" alt=""></span>
+              <span>
+                <div class="t">Minimal workspace, maximum focus</div>
+                <div class="d">Work • 5 min</div>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="side-block">
+          <h3>Categories</h3>
+          <div class="pills">
+            <a class="pill" href="#latest">Lifestyle</a>
+            <a class="pill" href="#latest">Productivity</a>
+            <a class="pill" href="#latest">Travel</a>
+            <a class="pill" href="#latest">Tech</a>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px">
+          <span class="logo" aria-hidden="true"></span>
+          <span>GameHub</span>
+        </div>
+        <p class="small">A modern, minimal blog template you can customize in minutes.</p>
+        <div class="pills">
+          <span class="pill">Responsive</span>
+          <span class="pill">Fast</span>
+          <span class="pill">Esports-friendly</span>
+        </div>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <div class="list" style="gap:8px">
+          <a href="index.html"><span class="t">Home</span></a>
+          <a href="about.html"><span class="t">About</span></a>
+          <a href="contact.html"><span class="t">Contact</span></a>
+        </div>
+      </div>
+      <div>
+        <h4>Get started</h4>
+        <p class="small">Edit the text inside HTML files and replace <code>images/placeholder.svg</code> with your images.</p>
+        <a class="btn primary" href="post.html" style="margin-top:8px">View a sample post <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12m-5-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="copy">© 2026 GameHub. Built as a downloadable template.</div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>
